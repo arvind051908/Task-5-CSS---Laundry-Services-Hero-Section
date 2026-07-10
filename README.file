@@ -1,0 +1,35 @@
+# Task 5: CSS - Laundry Services Hero Section
+
+A clean, modern, and pixel-perfect Hero section for a web application designed for a laundry service. This project has been built strictly following the structural constraints of the assignment, focusing on layout design using core CSS properties.
+
+---
+
+## 🚀 Live Demo / Preview
+![Laundry Services Preview](Screenshot%202026-07-10%20125251.png)
+
+---
+
+## 🎯 Task Requirements & Implementation
+
+Here is how the project meets all the assignment guidelines:
+
+### 1. Navigation Bar (Navbar)
+* **Sections Included:** Home, Services, About Us, Contact Us.
+* **Layout Structure:** Logo is aligned to the extreme left, and the user's name (`Username` button) is pinned to the extreme right.
+* **Strict Constraint (No Flexbox):** As required, `display: flex` has **not** been used for the navbar. Instead, elements are aligned side-by-side using `display: inline-block`, `vertical-align`, and text-justification.
+
+### 2. Hero Section
+* **Two-Div Layout:** Separated into a `.left` content container and a `.right` visual container.
+* **Left Div:** Features a bold heading with custom color-coded spans, a clear service description, and a "Book a service today!" call-to-action button.
+* **Right Div:** Houses a crisp, high-quality 3D laundry machine graphic centered to match the reference mockup.
+* **Strict Constraint (Viewport Units & No Scroll):** Built entirely using Viewport Height (`vh`) and Viewport Width (`vw`) units. The webpage automatically scales to fit the viewport perfectly on standard screens **without triggering any vertical or horizontal scrollbars**.
+
+---
+
+## 🛠️ Tech Stack Used
+
+* **HTML5:** Semantic structural layout.
+* **CSS3:** Custom system font stacks, native viewport units (`vh`/`vw`), and pure inline/inline-block layout flow configurations.
+
+---
+

@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #ffffff;
+    color: #334155;
+    width: 100vw;
+    height: 100vh;     
+    overflow: hidden;  
+}
+
+/* ====================
+     HEADER SECTION
+==================== */
+header {
+    width: 100%;
+    padding: 30px 8% 10px 8%;
+    text-align: justify;
+}
+
+
+header::after {
+    content: '';
+    display: inline-block;
+    width: 100%;
+}
+
+.logo {
+    display: inline-block; 
+    font-size: 32px; 
+    font-weight: 700;
+    color: #2b3a4a; 
+    letter-spacing: -0.5px;
+    vertical-align: middle;
+}
+
+nav {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block; 
+    margin: 0 16px;       
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #64748b; 
+    font-size: 16px; 
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+    color: #26a9ff;
+}
+
+.user-btn {
+    display: inline-block;
+    padding: 12px 26px; 
+    border: none;
+    border-radius: 12px;
+    background: #e6f4fe; 
+    color: #26a9ff; 
+    font-size: 15px; 
+    font-weight: 600;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* ====================
+   HERO SECTION 
+==================== */
+.hero {
+    width: 100vw;
+    height: 80vh;       
+    padding: 0 8%;
+    font-size: 0;       
+    text-align: center; 
+}
+
+
+.hero::before {
+    content: '';
+    display: inline-block;
+    height: 100%;
+    vertical-align: middle;
+}
+
+.left {
+    display: inline-block;
+    width: 50vw;        
+    text-align: left;
+    vertical-align: middle;
+    font-size: 16px;   
+}
+
+.left h1 {
+    font-size: 3.5vw;   
+    color: #2b3a4a;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.left span {
+    color: #26a9ff; 
+    display: block; 
+}
+
+.left p {
+    color: #94a3b8; 
+    font-size: 1.2vw; 
+    line-height: 1.6;
+    margin-bottom: 35px;
+    max-width: 460px; 
+}
+
+.hero-btn {
+    background: #26a9ff;
+    color: white;
+    padding: 16px 38px; 
+    border: none;
+    border-radius: 14px; 
+    font-size: 16px; 
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(33, 150, 243, 0.3);
+}
+
+
+.right {
+    display: inline-block;
+    width: 34vw;        
+    text-align: right;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+.right img {
+    width: 100%;
+    max-height: 55vh;   
+    object-fit: contain;
+}
